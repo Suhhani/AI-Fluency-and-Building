@@ -11,11 +11,11 @@ The focus is on understanding how businesses operate, where AI can add value and
 | Task  | Title | Deliverable |
 
 | 01    | [Map a Real Workflow]           | Business process map |
-         (./Task-01-Process-Mapping/)
+       
 | 02    | [Learn from 3 AI Failures]      | Case notes |
-         (./Task-02-AI-Failure-Analysis/) 
+       
 | 03    | [Second-Order Effects Chart]    | Consequence analysis |
-         (./Task-03-Second-Order-Effects/) 
+        
 
 ## Resources
 
